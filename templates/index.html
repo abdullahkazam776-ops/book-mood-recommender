@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mood Book Recommender</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>📚 Mood Based Book Recommender</h1>
+    <p class="subtitle">Tell us your mood and get the perfect book</p>
+
+    <select id="mood">
+        <option value="">Select Mood</option>
+        <option>Happy</option>
+        <option>Sad</option>
+        <option>Motivated</option>
+        <option>Romantic</option>
+        <option>Adventurous</option>
+    </select>
+
+    <select id="genre">
+        <option value="">Select Genre</option>
+        <option>Fiction</option>
+        <option>Non-Fiction</option>
+        <option>Self-Help</option>
+        <option>Fantasy</option>
+        <option>Thriller</option>
+    </select>
+
+    <select id="length">
+        <option value="">Book Length</option>
+        <option>Short</option>
+        <option>Medium</option>
+        <option>Long</option>
+    </select>
+
+    <select id="depth">
+        <option value="">Reading Type</option>
+        <option>Light Read</option>
+        <option>Deep Thinking</option>
+    </select>
+
+    <button onclick="getRecommendation()">✨ Get Recommendation</button>
+
+    <div id="result" class="result-card"></div>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
